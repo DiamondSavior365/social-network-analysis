@@ -1,0 +1,3 @@
+dataset,implementation,processes,runtime_seconds,speedup,efficiency_percent,cost
+facebook,serial,1,37.5429,1.0,100.0,37.5429
+facebook,parallel,4,12.6991,2.9563,73.91,50.7964
